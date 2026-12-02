@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STEPSTYLE | Premium Footwear</title>
+
+  <meta name="description" content="Discover premium shoes for men, women and kids at STEPSTYLE Bosaso.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement">
+    FREE DELIVERY ON ORDERS OVER $50
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <nav class="navbar container">
+
+      <a href="#" class="logo">STEP<span>STYLE</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Shop</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button id="searchToggle" class="icon-btn" aria-label="Search">⌕</button>
+        <button id="cartToggle" class="icon-btn cart-icon" aria-label="Cart">
+          ♡ <span id="cartCount">0</span>
+        </button>
+      </div>
+
+    </nav>
+
+    <div class="search-box container" id="searchBox">
+      <input type="search" id="searchInput" placeholder="Search for shoes...">
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+      <span class="eyebrow">WALK WITH CONFIDENCE</span>
+
+      <h1>STEP INTO<br><span>YOUR STYLE.</span></h1>
+
+      <p>
+        Discover the perfect shoes for every step of your journey.
+        Premium style, comfort and quality for everyone.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-dark">SHOP NOW</a>
+        <a href="#categories" class="btn btn-outline">EXPLORE COLLECTION</a>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <strong>100%</strong>
+          <span>Quality</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>Collections</span>
+        </div>
+        <div>
+          <strong>BOSASO</strong>
+          <span>Our Location</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=90"
+        alt="Premium red sneaker">
+      <div class="hero-image-label">
+        <span>NEW COLLECTION</span>
+        <strong>Designed for every step.</strong>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section container" id="categories">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">SHOP BY CATEGORY</span>
+        <h2>Find Your Perfect Pair</h2>
+      </div>
+      <p>Style for every age, every occasion and every journey.</p>
+    </div>
+
+    <div class="category-grid">
+
+      <button class="category-card" data-category="Men">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85" alt="Men shoes">
+        <span class="category-overlay">
+          <small>COLLECTION</small>
+          <strong>MEN</strong>
+          <span>SHOP NOW →</span>
+        </span>
+      </button>
+
+      <button class="category-card" data-category="Women">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd?auto=format&fit=crop&w=700&q=85" alt="Women shoes">
+        <span class="category-overlay">
+          <small>COLLECTION</small>
+          <strong>WOMEN</strong>
+          <span>SHOP NOW →</span>
+        </span>
+      </button>
+
+      <button class="category-card" data-category="Kids">
+        <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=700&q=85" alt="Kids shoes">
+        <span class="category-overlay">
+          <small>COLLECTION</small>
+          <strong>KIDS</strong>
+          <span>SHOP NOW →</span>
+        </span>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section products-section" id="products">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR COLLECTION</span>
+          <h2>Featured Products</h2>
+        </div>
+        <p>Quality footwear, carefully selected for your style.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Men">Men</button>
+        <button class="filter-btn" data-filter="Women">Women</button>
+        <button class="filter-btn" data-filter="Kids">Kids</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+
+    </div>
+  </section>
+
+  <!-- NEW ARRIVALS -->
+  <section class="new-arrivals section container" id="new-arrivals">
+
+    <div class="arrival-image">
+      <img
+        src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=1000&q=85"
+        alt="New footwear collection">
+    </div>
+
+    <div class="arrival-content">
+      <span class="eyebrow">JUST LANDED</span>
+      <h2>Fresh styles.<br>New beginnings.</h2>
+      <p>
+        Discover our newest collection designed to keep you stylish,
+        comfortable and confident every day.
+      </p>
+      <a href="#products" class="btn btn-dark">DISCOVER NEW ARRIVALS</a>
+    </div>
+
+  </section>
+
+  <!-- OFFER -->
+  <section class="offer-section">
+    <div class="offer-content">
+      <span class="eyebrow">LIMITED TIME OFFER</span>
+      <h2>UP TO <span>20% OFF</span></h2>
+      <p>Upgrade your style today. Find your next favorite pair.</p>
+      <a href="#products" class="btn btn-light">SHOP THE OFFER</a>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section container">
+
+    <div class="section-heading centered">
+      <span class="eyebrow">THE STEPSTYLE DIFFERENCE</span>
+      <h2>Why Choose Us?</h2>
+    </div>
+
+    <div class="benefits-grid">
+
+      <div class="benefit">
+        <div class="benefit-icon">✦</div>
+        <h3>Quality Products</h3>
+        <p>Carefully selected footwear designed for comfort and durability.</p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">$</div>
+        <h3>Affordable Prices</h3>
+        <p>Great style and quality at prices that suit your budget.</p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">♡</div>
+        <h3>Customer Service</h3>
+        <p>Friendly service and support to help you find your perfect pair.</p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">✧</div>
+        <h3>Stylish Collections</h3>
+        <p>Modern collections for men, women and children.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews-section section">
+
+    <div class="container">
+
+      <div class="section-heading centered">
+        <span class="eyebrow">CUSTOMER FEEDBACK</span>
+        <h2>What Our Customers Say</h2>
+      </div>
+
+      <div class="reviews-grid">
+
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Beautiful shoes and a comfortable fit. I love the quality!"</p>
+          <strong>Customer Review</strong>
+          <span>STEPSTYLE Customer</span>
+        </article>
+
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Great style, good price and friendly customer service."</p>
+          <strong>Customer Review</strong>
+          <span>STEPSTYLE Customer</span>
+        </article>
+
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"I found exactly the style I was looking for. Excellent experience."</p>
+          <strong>Customer Review</strong>
+          <span>STEPSTYLE Customer</span>
+        </article>
+
+      </div>
+
+      <p class="review-note">
+        * Sample testimonials for website presentation.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container newsletter-content">
+      <span class="eyebrow">STAY IN STYLE</span>
+      <h2>Join the STEPSTYLE Community</h2>
+      <p>Discover new arrivals, special offers and style updates.</p>
+
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+        <button type="submit" class="btn btn-dark">SUBSCRIBE</button>
+      </form>
+
+      <p id="newsletterMessage" class="newsletter-message"></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section section container" id="contact">
+
+    <div class="contact-content">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h2>We are here for you.</h2>
+      <p>
+        Have a question about sizes, products or orders?
+        Contact STEPSTYLE and we will be happy to help.
+      </p>
+
+      <div class="contact-details">
+        <p><strong>Location:</strong> Bosaso, Somalia</p>
+        <p><strong>Phone:</strong> 5527854</p>
+        <p><strong>WhatsApp:</strong> 5527854</p>
+      </div>
+
+      <a href="#" id="contactWhatsApp" class="btn btn-dark">
+        CONTACT US ON WHATSAPP
+      </a>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#" class="logo logo-footer">STEP<span>STYLE</span></a>
+        <p>
+          Step into your style with quality footwear for men,
+          women and kids in Bosaso.
+        </p>
+      </div>
+
+      <div>
+        <h4>QUICK LINKS</h4>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Shop</a>
+        <a href="#new-arrivals">New Arrivals</a>
+      </div>
+
+      <div>
+        <h4>COLLECTIONS</h4>
+        <a href="#products" data-footer-category="Men">Men</a>
+        <a href="#products" data-footer-category="Women">Women</a>
+        <a href="#products" data-footer-category="Kids">Kids</a>
+      </div>
+
+      <div>
+        <h4>CONTACT</h4>
+        <p>Bosaso, Somalia</p>
+        <p>Phone: 5527854</p>
+        <a id="footerWhatsApp" href="#">WhatsApp Us</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 STEPSTYLE. All rights reserved.</p>
+      <p>Walk with confidence.</p>
+    </div>
+
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+
+    <div class="cart-header">
+      <h2>Your Shopping Cart</h2>
+      <button id="closeCart" class="close-btn">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+
+      <button id="whatsappOrder" class="whatsapp-btn">
+        ORDER VIA WHATSAPP
+      </button>
+
+      <p class="cart-note">Orders will be confirmed through WhatsApp.</p>
+    </div>
+
+  </aside>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
